@@ -29,6 +29,7 @@
 9) Stanislav Krapivnik em português (Português) [🔗](https://www.youtube.com/@Krapivnik_PT)
 10) Sinyor Military [🔗](https://www.youtube.com/@SinyorMilitary)
 11) Azov - Canal oficial do 1º Corpo da Guarda Nacional da Ucrânia 'Azov' [🔗](https://www.youtube.com/@AZOVmedia)
+12) La Guerra Total - Historia y Ciencia Militar [🔗](https://www.youtube.com/@GuerraTotal)
 
 
 ---
