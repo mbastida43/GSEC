@@ -31,6 +31,10 @@
 
 1) Glenn Diesen - Professor de relações internacionais russas, com foco em geoeconomia, conservadorismo e Iniciativa da Grande Eurásia [🔗](https://t.me/glenndiesen)
 
+## História militar
+
+1) La Guerra Total - Historia y Ciencia Militar [🔗](https://t.me/laguerratotalhcm)
+
 ## Canais nacionais
 
 1) Flecha Mura - Linneker Santos [🔗](https://t.me/CanalFlechaMura)
