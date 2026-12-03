@@ -35,17 +35,17 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 
 ## 🇷🇺 História da Rússia e Dinastia Romanov
 
-1) **História Concisa da Rússia - Paul Bushkovitch**
-2) **A História da Rússia - Orlando Figes**
-3) **A Mais Breve História da Rússia - José Milhazes**
-4) **Uma História Cultural da Rússia - Orlando Figes**
-5) **A Tragédia de um Povo: A Revolução Russa (1891–1924) - Orlando Figes**
-6) **Breve História da União Soviética - Sheila Fitzpatrick**
-7) **Gulag: Uma História - Anne Applebaum**
-8) **Os Románov: 1613-1918 - Simon Sebag Montefiore**
-9) **Nicolau e Alexandra - Robert K. Massie**
-10) **Os últimos dias dos Romanov - Helen Rappaport**
-11) **Os Romanov: O fim da dinastia - Robert K. Massie**
+1) Panorama da história russa, da Rus de Kiev ao fim da União Soviética - **História Concisa da Rússia - Paul Bushkovitch**
+2) Mil anos de história russa e os mitos e ideias que moldaram a identidade do país - **A História da Rússia - Orlando Figes**
+3) Síntese rápida da história russa por um jornalista português que viveu décadas em Moscou - **A Mais Breve História da Rússia - José Milhazes**
+4) A cultura russa (literatura, música, arte e religião) dos tempos de Pedro, o Grande, à era soviética - **Uma História Cultural da Rússia - Orlando Figes**
+5) Relato abrangente da Revolução Russa, da fome de 1891 à morte de Lênin - **A Tragédia de um Povo: A Revolução Russa (1891–1924) - Orlando Figes**
+6) A trajetória da URSS, da revolução de 1917 ao colapso em 1991 - **Breve História da União Soviética - Sheila Fitzpatrick**
+7) História do sistema de campos de trabalho forçado soviético - **Gulag: Uma História - Anne Applebaum**
+8) Os três séculos da dinastia Romanov, de Miguel I a Nicolau II - **Os Románov: 1613-1918 - Simon Sebag Montefiore**
+9) Biografia do último czar e da czarina, e o drama da hemofilia do herdeiro Alexei - **Nicolau e Alexandra - Robert K. Massie**
+10) Os dias finais da família imperial em Ecaterimburgo até a execução em 1918 - **Os últimos dias dos Romanov - Helen Rappaport**
+11) A investigação sobre o destino e a identificação dos restos mortais da família imperial - **Os Romanov: O fim da dinastia - Robert K. Massie**
 
 
 ---
