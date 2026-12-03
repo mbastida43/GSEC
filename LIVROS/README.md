@@ -33,6 +33,20 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 7) Interpretação da história dos EUA por um historiador brasileiro - **Estados Unidos: uma história - Vitor Izecksohn**
 8) Os 116 dias que antecederam o lançamento da bomba atômica sobre Hiroshima - **Contagem regressiva 1945 - Chris Wallace**
 
+## 🇷🇺 História da Rússia e Dinastia Romanov
+
+1) **História Concisa da Rússia - Paul Bushkovitch**
+2) **A História da Rússia - Orlando Figes**
+3) **A Mais Breve História da Rússia - José Milhazes**
+4) **Uma História Cultural da Rússia - Orlando Figes**
+5) **A Tragédia de um Povo: A Revolução Russa (1891–1924) - Orlando Figes**
+6) **Breve História da União Soviética - Sheila Fitzpatrick**
+7) **Gulag: Uma História - Anne Applebaum**
+8) **Os Románov: 1613-1918 - Simon Sebag Montefiore**
+9) **Nicolau e Alexandra - Robert K. Massie**
+10) **Os últimos dias dos Romanov - Helen Rappaport**
+11) **Os Romanov: O fim da dinastia - Robert K. Massie**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
