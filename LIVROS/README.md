@@ -86,7 +86,7 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 10) O colapso da República de Weimar e a chegada dos nazistas ao poder - **A Chegada do Terceiro Reich - Richard J. Evans**
 11) Biografia de referência de Adolf Hitler e de seu papel no regime nazista - **Hitler - Ian Kershaw**
 
-## 🇬🇧 História da Inglaterra e do Império Britânico
+## 🇬🇧 História Inglesa
 
 1) Como os ingleses construíram e reinterpretaram sua própria história ao longo de mil anos - **The English and Their History - Robert Tombs**
 2) A formação da Inglaterra anglo-saxã, do fim do domínio romano à véspera da conquista normanda - **The Anglo-Saxons: A History of the Beginnings of England - Marc Morris**
