@@ -47,6 +47,18 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 10) Os dias finais da família imperial em Ecaterimburgo até a execução em 1918 - **Os últimos dias dos Romanov - Helen Rappaport**
 11) A investigação sobre o destino e a identificação dos restos mortais da família imperial - **Os Romanov: O fim da dinastia - Robert K. Massie**
 
+## 🇧🇷 História do Brasil
+
+1) A história do Brasil, da colonização aos dias atuais, com foco na construção da cidadania - **Brasil: uma biografia - Lilia Moritz Schwarcz e Heloisa Murgel Starling**
+2) Obra de referência que percorre a história brasileira do período colonial à redemocratização - **História do Brasil - Boris Fausto**
+3) Ensaio clássico sobre a herança ibérica e o "homem cordial" na formação brasileira - **Raízes do Brasil - Sérgio Buarque de Holanda**
+4) A formação da sociedade patriarcal brasileira a partir da relação entre a casa-grande e a senzala - **Casa-Grande & Senzala - Gilberto Freyre**
+5) Interpretação econômica da colônia e do sentido da colonização brasileira - **Formação do Brasil Contemporâneo - Caio Prado Júnior**
+6) A formação étnica e cultural do povo brasileiro a partir das matrizes indígena, europeia e africana - **O Povo Brasileiro: A Formação e o Sentido do Brasil - Darcy Ribeiro**
+7) A fuga da família real portuguesa para o Rio de Janeiro e seus impactos no Brasil - **1808 - Laurentino Gomes**
+8) Relato da Guerra de Canudos e retrato do sertão e do sertanejo - **Os Sertões - Euclides da Cunha**
+9) Os primeiros anos da ditadura militar, do golpe de 1964 ao AI-5 - **A Ditadura Envergonhada - Elio Gaspari**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
