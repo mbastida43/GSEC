@@ -72,6 +72,20 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 9) A história de três gerações de mulheres de uma família ao longo do século XX chinês - **Cisnes Selvagens: Três Filhas da China - Jung Chang**
 10) Biografia de Deng Xiaoping e das reformas que abriram e transformaram a economia chinesa - **Deng Xiaoping e a Transformação da China - Ezra F. Vogel**
 
+## 🇩🇪 História da Alemanha
+
+1) A unificação alemã sob Bismarck e a trajetória do Império até sua queda na Primeira Guerra - **Sangue e Ferro: Ascensão e queda do Império Alemão (1871-1918) - Katja Hoyer**
+2) Panorama acessível da história alemã, da Idade Média à reunificação - **História Concisa da Alemanha - Mary Fulbrook**
+3) A ascensão da Prússia de principado periférico a potência europeia, até sua extinção em 1947 - **Iron Kingdom: The Rise and Fall of Prussia, 1600–1947 - Christopher Clark**
+4) Romance sobre a experiência de jovens soldados alemães nas trincheiras da Primeira Guerra - **Nada de Novo no Front - Erich Maria Remarque**
+5) A Alemanha do século XX, do Império à reunificação, passando por guerras, nazismo e divisão - **A History of Twentieth-Century Germany - Ulrich Herbert**
+6) Fonte primária com a ideologia e o programa político de Hitler - **Mein Kampf (Minha Luta) - Adolf Hitler**
+7) As raízes do antissemitismo, do imperialismo e dos regimes totalitários nazista e stalinista - **Origens do Totalitarismo - Hannah Arendt**
+8) A experiência dos bombardeios aéreos sobre civis britânicos e alemães na Segunda Guerra - **Death from the Skies: How the British and Germans Survived Bombing in World War II - Dietmar Süss**
+9) Relato clássico da história do regime nazista, da ascensão de Hitler à derrota em 1945 - **Ascensão e Queda do Terceiro Reich - William L. Shirer**
+10) O colapso da República de Weimar e a chegada dos nazistas ao poder - **A Chegada do Terceiro Reich - Richard J. Evans**
+11) Biografia de referência de Adolf Hitler e de seu papel no regime nazista - **Hitler - Ian Kershaw**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
