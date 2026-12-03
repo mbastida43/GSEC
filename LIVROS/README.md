@@ -59,6 +59,19 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 8) Relato da Guerra de Canudos e retrato do sertão e do sertanejo - **Os Sertões - Euclides da Cunha**
 9) Os primeiros anos da ditadura militar, do golpe de 1964 ao AI-5 - **A Ditadura Envergonhada - Elio Gaspari**
 
+## 🇨🇳 História da China
+
+1) A trajetória da civilização chinesa contada a partir de seu povo, das origens aos dias atuais - **História da China: O retrato de uma civilização e de seu povo - Michael Wood**
+2) Obra coletiva que percorre a história chinesa da Antiguidade à China contemporânea - **A Grande História da China - Editora Manole (obra coletiva)**
+3) Síntese concisa e acessível de milênios de história chinesa - **The Shortest History of China - Linda Jaivin**
+4) Narrativa abrangente da história da China, das primeiras dinastias à República Popular - **China: A History - John Keay**
+5) A formação do primeiro Estado imperial chinês sob as dinastias Qin e Han - **The Early Chinese Empires: Qin and Han - Mark Edward Lewis**
+6) Um ano aparentemente comum da dinastia Ming que revela as estruturas e o declínio do império - **1587: A Year of No Significance - Ray Huang**
+7) Os ensinamentos de Confúcio, base do pensamento ético e político chinês - **Os Analectos - Confúcio**
+8) A China dos últimos séculos, do fim da dinastia Ming às reformas pós-Mao - **Em Busca da China Moderna - Jonathan D. Spence**
+9) A história de três gerações de mulheres de uma família ao longo do século XX chinês - **Cisnes Selvagens: Três Filhas da China - Jung Chang**
+10) Biografia de Deng Xiaoping e das reformas que abriram e transformaram a economia chinesa - **Deng Xiaoping e a Transformação da China - Ezra F. Vogel**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
