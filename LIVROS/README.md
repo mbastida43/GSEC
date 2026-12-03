@@ -22,6 +22,17 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 13) O papel dos think tanks na guerra de informação contra a Rússia (2023, Clarity Press) - **The Think Tank Racket: Managing the Information War with Russia - Glenn Diesen**
 14) A Guerra da Ucrânia e a ordem mundial eurasiática (2024, Clarity Press) - **The Ukraine War & the Eurasian World Order - Glenn Diesen**
 
+## 🇺🇸 História Americana
+
+1) **História dos Estados Unidos: Das origens ao século XXI - Leandro Karnal (e outros)**
+2) **Uma Breve História dos Estados Unidos - James West Davidson**
+3) **História Concisa dos Estados Unidos da América - Susan-Mary Grant**
+4) **Estas verdades: A história de formação dos Estados Unidos - Jill Lepore**
+5) **A People's History of the United States - Howard Zinn**
+6) **A história dos Estados Unidos da América - Kieron Connolly**
+7) **Estados Unidos: uma história - Vitor Izecksohn**
+8) **Contagem regressiva 1945 - Chris Wallace**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
