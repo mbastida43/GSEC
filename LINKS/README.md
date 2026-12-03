@@ -58,6 +58,10 @@ Nesta área serão disponibilizados **links de referência** essenciais para o e
 
   - https://www.youtube.com/watch?v=wamPc_Haj-Y
 
+13) Como a Rússia protege Kaliningrado do cerco da OTAN
+
+  - https://youtu.be/YyRQsdrv-cQ?si=ATEYh9oLlGzVw0uv
+
   
 
 
