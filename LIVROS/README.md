@@ -24,14 +24,14 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 
 ## 🇺🇸 História Americana
 
-1) **História dos Estados Unidos: Das origens ao século XXI - Leandro Karnal (e outros)**
-2) **Uma Breve História dos Estados Unidos - James West Davidson**
-3) **História Concisa dos Estados Unidos da América - Susan-Mary Grant**
-4) **Estas verdades: A história de formação dos Estados Unidos - Jill Lepore**
-5) **A People's History of the United States - Howard Zinn**
-6) **A história dos Estados Unidos da América - Kieron Connolly**
-7) **Estados Unidos: uma história - Vitor Izecksohn**
-8) **Contagem regressiva 1945 - Chris Wallace**
+1) Visão geral da história americana, da colonização aos dias atuais, escrita por historiadores brasileiros - **História dos Estados Unidos: Das origens ao século XXI - Leandro Karnal (e outros)**
+2) Síntese acessível da trajetória dos EUA, das colônias à superpotência global - **Uma Breve História dos Estados Unidos - James West Davidson**
+3) Panorama conciso da formação política, social e econômica dos EUA - **História Concisa dos Estados Unidos da América - Susan-Mary Grant**
+4) A formação dos EUA analisada a partir dos ideais de igualdade e soberania popular e de suas contradições - **Estas verdades: A história de formação dos Estados Unidos - Jill Lepore**
+5) A história americana contada sob a perspectiva dos povos indígenas, escravizados, trabalhadores e minorias - **A People's History of the United States - Howard Zinn**
+6) Narrativa ilustrada dos principais eventos da história americana - **A história dos Estados Unidos da América - Kieron Connolly**
+7) Interpretação da história dos EUA por um historiador brasileiro - **Estados Unidos: uma história - Vitor Izecksohn**
+8) Os 116 dias que antecederam o lançamento da bomba atômica sobre Hiroshima - **Contagem regressiva 1945 - Chris Wallace**
 
 
 ---
