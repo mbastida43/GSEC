@@ -86,6 +86,18 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 10) O colapso da República de Weimar e a chegada dos nazistas ao poder - **A Chegada do Terceiro Reich - Richard J. Evans**
 11) Biografia de referência de Adolf Hitler e de seu papel no regime nazista - **Hitler - Ian Kershaw**
 
+## 🇬🇧 História da Inglaterra e do Império Britânico
+
+1) Como os ingleses construíram e reinterpretaram sua própria história ao longo de mil anos - **The English and Their History - Robert Tombs**
+2) A formação da Inglaterra anglo-saxã, do fim do domínio romano à véspera da conquista normanda - **The Anglo-Saxons: A History of the Beginnings of England - Marc Morris**
+3) A invasão de Guilherme, o Conquistador, em 1066 e a transformação da Inglaterra sob os normandos - **The Norman Conquest - Marc Morris**
+4) Panorama conciso da história britânica, das origens aos dias atuais - **História Concisa da Grã-Bretanha - W. A. Speck**
+5) A expansão do Império Britânico e seu papel na formação do mundo moderno - **Império: Como os britânicos fizeram o mundo moderno - Niall Ferguson**
+6) A expansão global britânica e as forças que moldaram e limitaram o império - **Unfinished Empire: The Global Expansion of Britain - John Darwin**
+7) A violência sistemática usada para conquistar e manter o Império Britânico - **Legacy of Violence: A History of the British Empire - Caroline Elkins**
+8) Como a Companhia das Índias Orientais conquistou e saqueou o subcontinente indiano - **The Anarchy: The East India Company, Corporate Violence, and the Pillage of an Empire - William Dalrymple**
+9) O legado do imperialismo na identidade e na sociedade britânica atual - **Empireland: How Imperialism Has Shaped Modern Britain - Sathnam Sanghera**
+
 
 ---
 📊 *Retornar para a [Base de Conhecimento](../README.md).*
