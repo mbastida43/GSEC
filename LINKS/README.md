@@ -66,6 +66,10 @@ Nesta área serão disponibilizados **links de referência** essenciais para o e
 
   - https://map.ukrainealarm.com/
 
+15) Site onde mostra contagem de mortos russos
+
+  - https://en.zona.media/
+
 
 
 ---
