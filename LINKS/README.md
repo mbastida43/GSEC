@@ -70,6 +70,10 @@ Nesta área serão disponibilizados **links de referência** essenciais para o e
 
   - https://en.zona.media/
 
+16) Telegram - Operação Militar Especial
+
+  - https://t.me/RussObzorZ
+
 
 
 ---
