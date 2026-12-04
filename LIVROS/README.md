@@ -21,6 +21,7 @@ Nesta área serão disponibilizados **livros de referência** essenciais para o 
 12) A russofobia como propaganda na política internacional (2022, Palgrave Macmillan) - **Russophobia: Propaganda in International Politics - Glenn Diesen**
 13) O papel dos think tanks na guerra de informação contra a Rússia (2023, Clarity Press) - **The Think Tank Racket: Managing the Information War with Russia - Glenn Diesen**
 14) A Guerra da Ucrânia e a ordem mundial eurasiática (2024, Clarity Press) - **The Ukraine War & the Eurasian World Order - Glenn Diesen**
+15) Lições de diplomacia e estratégia de grandes líderes, de Átila a Kissinger, para governar em tempos de conflito - **Diplomacia das grandes potências: de Átila a Kissinger: a arte de governar em tempos de conflito - A. Wess Mitchell**
 
 ## 🇺🇸 História Americana
 
