@@ -62,7 +62,10 @@ Nesta área serão disponibilizados **links de referência** essenciais para o e
 
   - https://youtu.be/YyRQsdrv-cQ?si=ATEYh9oLlGzVw0uv
 
-  
+14) Mapa da Ucrânia
+
+  - https://map.ukrainealarm.com/
+
 
 
 ---
