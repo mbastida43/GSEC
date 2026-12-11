@@ -74,6 +74,10 @@ Nesta área serão disponibilizados **links de referência** essenciais para o e
 
   - https://svitlobot.in.ua/
 
+17) Como a Rússia mantém sua presença militar na região do Báltico, membro da OTAN.
+
+  - https://youtu.be/pqSGLBQt3wY?si=Lurd9tYNRnKTPzYN
+
 ----
 ## ✈️ Telegram
 
