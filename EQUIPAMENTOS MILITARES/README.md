@@ -1,7 +1,5 @@
 # EQUIPAMENTOS MILITARES
 
-Learn from the base [🔗](https://www.youtube.com/@Learnfromthebase)
-
 Machines of Sea & Sky [🔗](https://www.youtube.com/@MachinesofSeaSky)
 
 ## Rússia
