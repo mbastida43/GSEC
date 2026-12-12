@@ -2,10 +2,11 @@
 
 Machines of Sea & Sky [🔗](https://www.youtube.com/@MachinesofSeaSky)
 
+Learn from the base [🔗](https://www.youtube.com/@Learnfromthebase)
+
 ## Rússia
 
-1) Learn from the base [🔗](https://www.youtube.com/@Learnfromthebase)
-- RS-28 Sarmat [🔗](https://youtu.be/KWBQZYsZU80?si=WlR-bVdk90VkkMF_) 
+1) RS-28 Sarmat [🔗](https://youtu.be/KWBQZYsZU80?si=WlR-bVdk90VkkMF_) 
 
 ## Especificações Técnicas
 
